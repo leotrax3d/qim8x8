@@ -1,0 +1,19 @@
+[package]
+name = "qim8x8-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "qim8x8"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+qim8x8-core = { path = "../qim8x8-core" }
+clap = { version = "4", features = ["derive"] }
+rpassword = "7"
+zeroize = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
